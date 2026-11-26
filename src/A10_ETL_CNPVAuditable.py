@@ -5,7 +5,7 @@ import numpy as np
 # 1. CONFIGURACIÓN
 # ==========================================
 ARCHIVO_ENTRADA = 'conjunto_de_datos_ageb_urbana_09_cpv2020.csv'
-ARCHIVO_SALIDA = 'CNPV_CDMX_AGEBS_Limpio.csv'
+ARCHIVO_SALIDA = 'CNPV_CDMX_AGEBS.csv'
 ARCHIVO_AUDITORIA = 'Auditoria_Limpieza_Censo.csv'
 
 print("🔄 Iniciando pipeline de limpieza V3 (Enfoque CDMX)...")
@@ -50,10 +50,36 @@ print("\n🔎 Filtrando exclusivamente CDMX y nivel AGEB...")
 # 1. Solo Ciudad de México (Entidad 09)
 df = df[df['ENTIDAD'] == '09'].copy()
 
+# ==========================================
+# 3.1. CONTEO DE MANZANAS POR AGEB (NUEVO)
+# ==========================================
+print("🧮 Calculando número de manzanas por AGEB...")
+
+# Agrupamos por las claves geográficas y contamos las manzanas EXCLUYENDO el registro '000' (que es el total)
+conteo_manzanas = (
+    df[df['MZA'] != '000']
+    .groupby(['ENTIDAD', 'MUN', 'LOC', 'AGEB'])['MZA']
+    .nunique()
+    .reset_index()
+    .rename(columns={'MZA': 'NUM_MZA'})
+)
+
+print(f"   ✅ Se calcularon {len(conteo_manzanas):,} AGEBs con conteo de manzanas.")
+
+# ==========================================
+# 3.2. FILTRADO DE TOTALES DE AGEB
+# ==========================================
 # 2. Solo totales de AGEB (MZA == '000' y AGEB != '0000' para descartar totales de municipio/entidad)
 df = df[(df['MZA'] == '000') & (df['AGEB'] != '0000')].copy()
 
+# Fusionar el conteo de manzanas con el DataFrame filtrado
+df = df.merge(conteo_manzanas, on=['ENTIDAD', 'MUN', 'LOC', 'AGEB'], how='left')
+
+# Rellenar con 0 cualquier AGEB que no tenga manzanas (caso borde)
+df['NUM_MZA'] = df['NUM_MZA'].fillna(0).astype(int)
+
 print(f"📊 Registros filtrados (AGEBs urbanas de CDMX): {len(df):,}")
+print(f"   📐 Manzanas promedio por AGEB: {df['NUM_MZA'].mean():.1f}")
 
 if len(df) == 0:
     print("❌ Error: El filtro dejó el DataFrame vacío.")
@@ -127,7 +153,8 @@ auditoria = {
     'Etapa': ['Inicial (Filtro CDMX + AGEB)', 'Final (Imputación completa)'],
     'Registros': [len(df), len(df_final)],
     'POBTOT_Suma': [pobtot_inicial, pobtot_final],
-    'Porcentaje_Poblacion': ['100%', f"{(pobtot_final/pobtot_inicial)*100:.2f}%"]
+    'Porcentaje_Poblacion': ['100%', f"{(pobtot_final/pobtot_inicial)*100:.2f}%"],
+    'Manzanas_Promedio_AGEb': [df['NUM_MZA'].mean(), df_final['NUM_MZA'].mean()]
 }
 df_auditoria = pd.DataFrame(auditoria)
 df_auditoria.to_csv(ARCHIVO_AUDITORIA, index=False, encoding='utf-8-sig')

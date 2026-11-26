@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  jupyter:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: observatorio-jupyter
+    ports:
+      - "8888:8888"
+    volumes:
+      # Monta tu carpeta local dentro del contenedor en /app
+      - .:/app
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+    restart: unless-stopped

@@ -1,8 +1,18 @@
-# Ignorar datos crudos (son muy pesados para GitHub)
-data/raw/
+# NO subir datos raw (confidencialidad INEGI)
+data/raw/*.csv
+data/raw/*.xlsx
 
-# Ignorar archivos temporales de Python
-__pycache__/
+# Archivos de sistema
+.DS_Store
+Thumbs.db
 *.pyc
-.env
+__pycache__/
 
+# Archivos de entorno
+.env
+venv/
+.venv/
+
+# Archivos temporales
+*.tmp
+*.log

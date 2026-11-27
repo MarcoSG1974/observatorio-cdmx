@@ -1,0 +1,15 @@
+observatorio-cdmx/
+├── src/                    # Scripts de procesamiento (Python)
+│   ├── A21_..._ENUT.py     # Características del hogar (Nivel persona/hogar)
+│   ├── A22_..._ENASIC.py   # Demanda de cuidados (Nacional)
+│   ├── A23_..._ENUT.py     # Oferta no remunerada (Nivel persona)
+│   ├── A23_..._ENASIC.py   # Oferta de cuidadores (Nacional)
+│   ├── A24_..._ENUT.py     # Oferta contratada (Nivel hogar)
+│   ├── A26_..._ENUT.py     # Características de vivienda
+│   └── A30_Consolidador.py # Generador del Excel ejecutivo
+├── data/
+│   ├── raw/                # ⚠️ NO SUBIR (Confidencialidad INEGI)
+│   └── processed/          # Archivos CSV expandidos y Excel final
+├── docs/                   # Diccionarios y referencias metodológicas
+├── .gitignore              # Excluye data/raw/ y archivos de sistema
+└── README.md               # Este manual

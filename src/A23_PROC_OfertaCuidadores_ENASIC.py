@@ -7,7 +7,7 @@ from pathlib import Path
 # ==========================================
 PROYECTO_ROOT = Path(__file__).resolve().parent.parent
 ARCHIVO_TPOB_CUI = PROYECTO_ROOT / 'data' / 'raw' / 'TPOB_CUI.csv'
-ARCHIVO_SALIDA = PROYECTO_ROOT / 'data' / 'processed' / '3_Oferta_Cuid_ENASIC_Proc.csv'
+ARCHIVO_SALIDA = PROYECTO_ROOT / 'data' / 'processed' / '9_Oferta_Cuid_ENASIC_Proc.csv'
 
 APLICAR_EXPANSION = True
 
@@ -256,10 +256,10 @@ def procesar_grupo_oferta(df, suffix, mask_pob):
     
     # --- 5.7. Disposición ---
     df[f'OFERTA_DISP_PROF_{suffix}'] = np.where(
-        mask_pob & (df['P6_47'] == '1'), 1, 0
+    (df[f'OFERTA_CUID_EXT_{suffix}'] == 1) & (df['P6_47'] == '1'), 1, 0
     )
     df[f'OFERTA_DISP_CAP_{suffix}'] = np.where(
-        mask_pob & (df['P6_48'] == '1'), 1, 0
+        (df[f'OFERTA_CUID_EXT_{suffix}'] == 1) & (df['P6_48'] == '1'), 1, 0
     )
 
 # ==========================================

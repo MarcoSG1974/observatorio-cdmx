@@ -10,7 +10,7 @@ warnings.simplefilter(action='ignore', category=pd.errors.PerformanceWarning)
 PROYECTO_ROOT = Path(__file__).resolve().parent.parent
 ARCHIVO_ENTRADA = PROYECTO_ROOT / 'data' / 'raw' / 'enut_tsdem.csv'
 ARCHIVO_TVAR = PROYECTO_ROOT / 'data' / 'raw' / 'enut_tvar_crea.csv'
-ARCHIVO_SALIDA = PROYECTO_ROOT / 'data' / 'processed' / '1_Caract_Cuid_Parentesco_ENUT_Proc.csv'
+ARCHIVO_SALIDA = PROYECTO_ROOT / 'data' / 'processed' / '7_Caract_Cuid_Parentesco_ENUT_Proc.csv'
 
 APLICAR_EXPANSION = True
 
@@ -236,16 +236,15 @@ for llave_viv, grupo_hogar in df.groupby('LLAVEVIV'):
         
         # Procesar cada rol
         roles = [
-            ('JEFE_F', 1, 2),
-            ('JEFE_M', 1, 1),
-            ('ESPOSO', 2, None),
-            ('HIJA_O', 3, None),
-            ('NIETA_O', 4, None),
-            ('NUERA_YERNO', 5, None),
-            ('HERMANA_CUNADA', 6, None),
-            ('MADRE_PADRE', 7, None),
-            ('SUEGRA', 8, None),
-            ('OTRO', 9, None)
+            ('JEFE_F', 1, 2),           # Jefe(a) mujer
+            ('JEFE_M', 1, 1),           # Jefe(a) hombre
+            ('ESPOSA', 2, None),        # Esposa(o)/compañera(o)
+            ('HIJA_O', 3, None),        # Hija(o)
+            ('NIETA_O', 4, None),       # Nieta(o)
+            ('NUERA_YERNO', 5, None),   # Nuera o yerno
+            ('MADRE_PADRE_SUEGRA', 6, None),  # Madre, padre o suegra (juntos)
+            ('OTRO_PARENTESCO', 7, None),     # Otro parentesco
+            ('SIN_PARENTESCO', 8, None),      # Sin parentesco
         ]
         
         for rol_nombre, paren, sexo in roles:

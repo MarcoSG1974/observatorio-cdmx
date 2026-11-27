@@ -8,7 +8,7 @@ warnings.simplefilter(action='ignore', category=pd.errors.PerformanceWarning)
 # ==========================================
 PROYECTO_ROOT = Path(__file__).resolve().parent.parent
 ARCHIVO_TCSDEMPO = PROYECTO_ROOT / 'data' / 'raw' / 'TCSDEMPO.csv'
-ARCHIVO_SALIDA = PROYECTO_ROOT / 'data' / 'processed' / '2_Demanda_Receptores_Cuidado_ENASIC_Proc.csv'
+ARCHIVO_SALIDA = PROYECTO_ROOT / 'data' / 'processed' / '8_Demanda_Receptores_Cuidado_ENASIC_Proc.csv'
 
 # ⚙️ PARÁMETRO DE EXPANSIÓN (Dormido por defecto)
 APLICAR_EXPANSION = True

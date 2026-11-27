@@ -10,7 +10,7 @@ warnings.simplefilter(action='ignore', category=pd.errors.PerformanceWarning)
 PROYECTO_ROOT = Path(__file__).resolve().parent.parent
 ARCHIVO_THOGAR = PROYECTO_ROOT / 'data' / 'raw' / 'enut_thogar.csv'
 ARCHIVO_TSDEM = PROYECTO_ROOT / 'data' / 'raw' / 'enut_tsdem.csv'
-ARCHIVO_SALIDA = PROYECTO_ROOT / 'data' / 'processed' / '4_Caract_Econ_Hogar_ENUT_Proc.csv'
+ARCHIVO_SALIDA = PROYECTO_ROOT / 'data' / 'processed' / '10_Caract_Econ_Hogar_ENUT_Proc.csv'
 
 APLICAR_EXPANSION = True
 

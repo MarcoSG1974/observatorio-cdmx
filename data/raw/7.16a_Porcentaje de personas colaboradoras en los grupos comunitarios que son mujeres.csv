@@ -1,0 +1,22 @@
+Alcaldia,Porcentaje,Tipo_alojamiento
+AO,100,adultos mayores
+AO,100,albergue_dormitorio_publico
+BJ,100,albergue_dormitorio_publico
+AZC,85.36585366,adultos mayores
+TLAL,80,hospital_psiquiatrico
+CDMX,77.86885246,adultos mayores
+GAM,75,adultos mayores
+IZTAC,71.42857143,albergues_poblacion_vulnerable
+MH,71.42857143,hospital_psiquiatrico
+CDMX,71.42857143,albergues_poblacion_vulnerable
+COY,70,albergue_dormitorio_publico
+AZC,60,rehabilitacion_adicciones
+COY,50,menores_edad
+GAM,50,albergue_dormitorio_publico
+IZTAC,40,albergue_dormitorio_publico
+CDMX,35.52631579,albergue_dormitorio_publico
+CDMX,28.37837838,hospital_psiquiatrico
+CDMX,24,rehabilitacion_adicciones
+IZTAP,20,albergue_dormitorio_publico
+CDMX,12.5,menores_edad
+XOCH,0,rehabilitacion_adicciones

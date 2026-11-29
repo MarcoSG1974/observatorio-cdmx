@@ -1,0 +1,113 @@
+Edad,Sexo,Valor,Tipo_seguro
+0 a 4,Mujeres,2.35941801,IMSS
+5 a 9,Mujeres,2.949272513,IMSS
+10 a 14,Mujeres,3.02791978,IMSS
+15 a 19,Mujeres,4.640188753,IMSS
+20 a 24,Mujeres,3.381832481,IMSS
+25 a 29,Mujeres,4.246952418,IMSS
+30 a 34,Mujeres,3.657097916,IMSS
+35 a 39,Mujeres,3.539127015,IMSS
+40 a 44,Mujeres,3.93236335,IMSS
+45 a 49,Mujeres,3.971686984,IMSS
+50 a 54,Mujeres,3.303185214,IMSS
+55 a 59,Mujeres,3.14589068,IMSS
+60 a 64,Mujeres,3.263861581,IMSS
+65+,Mujeres,8.493904837,IMSS
+0 a 4,hombres,2.24144711,IMSS
+5 a 9,hombres,2.870625246,IMSS
+10 a 14,hombres,3.263861581,IMSS
+15 a 19,hombres,4.325599685,IMSS
+20 a 24,hombres,4.915454188,IMSS
+25 a 29,hombres,3.696421549,IMSS
+30 a 34,hombres,3.460479748,IMSS
+35 a 39,hombres,3.893039717,IMSS
+40 a 44,hombres,3.02791978,IMSS
+45 a 49,hombres,2.35941801,IMSS
+50 a 54,hombres,2.831301612,IMSS
+55 a 59,hombres,2.084152576,IMSS
+60 a 64,hombres,1.887534408,IMSS
+65+,hombres,5.230043256,IMSS
+0 a 4,Mujeres,2.291105121,ISSSTE
+5 a 9,Mujeres,2.830188679,ISSSTE
+10 a 14,Mujeres,2.830188679,ISSSTE
+15 a 19,Mujeres,3.638814016,ISSSTE
+20 a 24,Mujeres,2.156334232,ISSSTE
+25 a 29,Mujeres,2.291105121,ISSSTE
+30 a 34,Mujeres,3.234501348,ISSSTE
+35 a 39,Mujeres,3.369272237,ISSSTE
+40 a 44,Mujeres,4.447439353,ISSSTE
+45 a 49,Mujeres,5.795148248,ISSSTE
+50 a 54,Mujeres,5.525606469,ISSSTE
+55 a 59,Mujeres,4.986522911,ISSSTE
+60 a 64,Mujeres,4.716981132,ISSSTE
+65+,Mujeres,11.05121294,ISSSTE
+0 a 4,hombres,1.752021563,ISSSTE
+5 a 9,hombres,2.5606469,ISSSTE
+10 a 14,hombres,2.425876011,ISSSTE
+15 a 19,hombres,3.369272237,ISSSTE
+20 a 24,hombres,1.482479784,ISSSTE
+25 a 29,hombres,1.482479784,ISSSTE
+30 a 34,hombres,1.617250674,ISSSTE
+35 a 39,hombres,2.291105121,ISSSTE
+40 a 44,hombres,2.425876011,ISSSTE
+45 a 49,hombres,2.5606469,ISSSTE
+50 a 54,hombres,4.986522911,ISSSTE
+55 a 59,hombres,3.908355795,ISSSTE
+60 a 64,hombres,2.964959569,ISSSTE
+65+,hombres,7.008086253,ISSSTE
+0 a 4,Mujeres,4.097818903,Seguro Popular
+5 a 9,Mujeres,6.014540648,Seguro Popular
+10 a 14,Mujeres,5.353602115,Seguro Popular
+15 a 19,Mujeres,4.362194316,Seguro Popular
+20 a 24,Mujeres,4.494382022,Seguro Popular
+25 a 29,Mujeres,3.63516193,Seguro Popular
+30 a 34,Mujeres,3.767349636,Seguro Popular
+35 a 39,Mujeres,3.23859881,Seguro Popular
+40 a 44,Mujeres,5.155320555,Seguro Popular
+45 a 49,Mujeres,4.296100463,Seguro Popular
+50 a 54,Mujeres,3.172504957,Seguro Popular
+55 a 59,Mujeres,2.379378718,Seguro Popular
+60 a 64,Mujeres,1.387970919,Seguro Popular
+65+,Mujeres,5.221414408,Seguro Popular
+0 a 4,hombres,3.965631196,Seguro Popular
+5 a 9,hombres,5.816259088,Seguro Popular
+10 a 14,hombres,4.03172505,Seguro Popular
+15 a 19,hombres,4.097818903,Seguro Popular
+20 a 24,hombres,2.313284865,Seguro Popular
+25 a 29,hombres,2.577660278,Seguro Popular
+30 a 34,hombres,2.974223397,Seguro Popular
+35 a 39,hombres,2.577660278,Seguro Popular
+40 a 44,hombres,2.842035691,Seguro Popular
+45 a 49,hombres,3.04031725,Seguro Popular
+50 a 54,hombres,2.908129544,Seguro Popular
+55 a 59,hombres,2.048909451,Seguro Popular
+60 a 64,hombres,1.387970919,Seguro Popular
+65+,hombres,2.842035691,Seguro Popular
+0 a 4,Mujeres,1.149425287,Seguro Privado
+5 a 9,Mujeres,6.896551724,Seguro Privado
+10 a 14,Mujeres,3.448275862,Seguro Privado
+15 a 19,Mujeres,6.896551724,Seguro Privado
+20 a 24,Mujeres,2.298850575,Seguro Privado
+25 a 29,Mujeres,2.298850575,Seguro Privado
+30 a 34,Mujeres,2.298850575,Seguro Privado
+35 a 39,Mujeres,2.298850575,Seguro Privado
+40 a 44,Mujeres,4.597701149,Seguro Privado
+45 a 49,Mujeres,5.747126437,Seguro Privado
+50 a 54,Mujeres,6.896551724,Seguro Privado
+55 a 59,Mujeres,3.448275862,Seguro Privado
+60 a 64,Mujeres,0,Seguro Privado
+65+,Mujeres,5.747126437,Seguro Privado
+0 a 4,hombres,2.298850575,Seguro Privado
+5 a 9,hombres,3.448275862,Seguro Privado
+10 a 14,hombres,2.298850575,Seguro Privado
+15 a 19,hombres,3.448275862,Seguro Privado
+20 a 24,hombres,1.149425287,Seguro Privado
+25 a 29,hombres,3.448275862,Seguro Privado
+30 a 34,hombres,1.149425287,Seguro Privado
+35 a 39,hombres,3.448275862,Seguro Privado
+40 a 44,hombres,10.34482759,Seguro Privado
+45 a 49,hombres,1.149425287,Seguro Privado
+50 a 54,hombres,5.747126437,Seguro Privado
+55 a 59,hombres,4.597701149,Seguro Privado
+60 a 64,hombres,0,Seguro Privado
+65+,hombres,3.448275862,Seguro Privado

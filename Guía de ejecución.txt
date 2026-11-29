@@ -1,0 +1,57 @@
+⚙️ Guía de Ejecución (Paso a Paso)
+1. Preparación de Datos Crudos
+Descarga los microdatos oficiales del INEGI y colócalos en data/raw/:
+
+    ENUT 2024: enut_tsdem.csv, enut_tvar_crea.csv, enut_thogar.csv, enut_tvivienda.csv
+    ENASIC 2022: TCSDEMPO.csv, TPOB_CUI.csv
+
+Nota: Estos archivos están excluidos del repositorio por restricciones de confidencialidad.
+2. Configuración de Factores de Expansión
+Cada script cuenta con un parámetro al inicio:
+
+python
+	APLICAR_EXPANSION = True  # Cambiar a False para modo validación (muestras)
+
+
+3. Orden de Ejecución
+Ejecuta los scripts en el siguiente orden desde la terminal:
+
+bash
+	# Fase 1: Extracción y Expansión
+	python3 src/A21_PROC_CaractCuid_ENUT.py
+	python3 src/A22_PROC_DemandaReceptCuidado_ENASIC.py
+	python3 src/A23_PROC_OfertaCuid_ENUT.py
+	python3 src/A23_PROC_OfertaCuidadores_ENASIC.py
+	python3 src/A24_PROC_CaractEconHogar_ENUT.py
+	python3 src/A26_PROC_Vivienda_ENUT.py
+
+	# Fase 2: Consolidación
+	python3 src/A30_ConsolidadorEjecutivo_CDMX.py
+
+4. Resultado Esperado
+El script A30 generará el archivo Entregable_CDMX_Cuidados.xlsx en data/processed/, conteniendo 7 hojas:
+
+    Perfil Sociodemográfico
+    Oferta Contratada
+    Oferta No Remunerada
+    Demanda (ENASIC)
+    Perfil de Cuidadores
+    Vivienda
+    Brecha de Cuidados (Método Conservador y Supuesto 20h)
+
+🔬 Nota Metodológica: El "Patrón Dorado"
+A diferencia de un ETL tradicional que imputa ceros o promedios, este pipeline implementa un sistema de banderas (_NUM, _TOP, _NA). 
+
+    Los valores top-coded (ej. 98000, 97) se preservan para sumas totales pero se excluyen de los promedios para no inflar las medias.
+    Los códigos NA (ej. 99888, 99, 'b') se nulifican estructuralmente.
+    Esto garantiza que los indicadores de brecha sean estadísticamente defendibles ante auditorías.
+
+⚠️ Limitaciones y Supuestos
+
+    ENASIC es nacional: Las cifras de demanda y cuidadores se usan como proxy de tasas para la CDMX.
+    Cuidados Pasivos: Las variables CUID_*_CON_CP de ENUT incluyen vigilancia pasiva, lo que puede inflar ligeramente las horas totales.
+    Supuesto de Brecha (Método B): Se asumen 20 horas/semana por persona vulnerable como proxy de intensidad, basado en el promedio observado del grupo 60+.
+
+📄 Licencia y Uso
+Proyecto académico. Los microdatos pertenecen al INEGI. El código y la metodología de procesamiento son de libre uso citando la fuente.
+

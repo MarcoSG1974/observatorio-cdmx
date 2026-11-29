@@ -1,0 +1,35 @@
+Sexo,Porcentaje,Institucion,Razon
+Mujeres,15.13879066,IMSS,No tiene necesidad
+Mujeres,14.96935408,IMSS,No confía en los servicios
+Hombres,14.09933404,IMSS,No tiene necesidad
+Hombres,5.164869165,Seguro Popular,No tiene necesidad
+Mujeres,4.761168081,Seguro Popular,No tiene necesidad
+Hombres,3.875677746,ISSSTE,No tiene necesidad
+Mujeres,3.549328147,ISSSTE,No confía en los servicios
+Hombres,3.455769684,ISSSTE,No confía en los servicios
+Mujeres,3.02481141,ISSSTE,No tiene necesidad
+Hombres,2.895892268,Seguro Popular,No tiene dinero para pagar los gastos o el servicio
+Mujeres,2.681518152,IMSS,No tiene dinero para pagar los gastos o el servicio
+Mujeres,2.594589816,Seguro Popular,No confía en los servicios
+Mujeres,1.977987977,Seguro Popular,No tiene dinero para pagar los gastos o el servicio
+Hombres,1.88074611,IMSS,No tiene dinero para pagar los gastos o el servicio
+Mujeres,1.869695898,IMSS_PEMEX/Defensa/Marina,No tiene necesidad
+Hombres,1.769507308,IMSS,No confía en los servicios
+Mujeres,1.201526403,ISSSTE,No tiene dinero para pagar los gastos o el servicio
+Mujeres,1.173532532,IMSS,Otro motivo
+Mujeres,1.095444366,Seguro Popular,No tiene derecho
+Mujeres,1.048296794,PEMEX/Defensa/Marina,No tiene necesidad
+Mujeres,1.035036539,Seguro Popular,Otro motivo
+Mujeres,0.968735266,ISSSTE_Privado,No confía en los servicios
+Hombres,0.965051862,IMSS,No tiene quién lo lleve o lo recoja
+Hombres,0.963578501,Seguro Popular,No confía en los servicios
+Hombres,0.960631777,PEMEX/Defensa/Marina,No tiene necesidad
+Hombres,0.934847949,IMSS_PEMEX/Defensa/Marina,No tiene necesidad
+Hombres,0.878860207,IMSS,Otro motivo
+Hombres,0.868546676,PEMEX/Defensa/Marina,No hay o le queda lejos
+Hombres,0.847919613,IMSS,No tiene derecho
+Mujeres,0.798561999,Seguro Popular,No hay lugar
+Hombres,0.774988213,IMSS,No hay lugar
+Mujeres,0.774988213,IMSS,No hay o le queda lejos
+Hombres,0.744047619,ISSSTE,No hay o le queda lejos
+Hombres,0.256364922,Seguro Popular,No tiene derecho

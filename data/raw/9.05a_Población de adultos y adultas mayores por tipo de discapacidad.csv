@@ -1,0 +1,57 @@
+Edad,Sexo,Total,Tipo_discapacidad
+60 a 64,Hombre,1261,Visual
+65 a 69,Hombre,1054,Visual
+70 a 79,Hombre,1578,Visual
+80 y más,Hombre,1057,Visual
+60 a 64,Mujer,1714,Visual
+65 a 69,Mujer,1507,Visual
+70 a 79,Mujer,2212,Visual
+80 y más,Mujer,1752,Visual
+60 a 64,Hombre,661,Auditiva
+65 a 69,Hombre,701,Auditiva
+70 a 79,Hombre,1451,Auditiva
+80 y más,Hombre,1184,Auditiva
+60 a 64,Mujer,704,Auditiva
+65 a 69,Mujer,758,Auditiva
+70 a 79,Mujer,1355,Auditiva
+80 y más,Mujer,1697,Auditiva
+60 a 64,Hombre,902,Motriz
+65 a 69,Hombre,967,Motriz
+70 a 79,Hombre,1706,Motriz
+80 y más,Hombre,1345,Motriz
+60 a 64,Mujer,1637,Motriz
+65 a 69,Mujer,1676,Motriz
+70 a 79,Mujer,2814,Motriz
+80 y más,Mujer,2581,Motriz
+60 a 64,Hombre,404,Recordar
+65 a 69,Hombre,463,Recordar
+70 a 79,Hombre,915,Recordar
+80 y más,Hombre,782,Recordar
+60 a 64,Mujer,666,Recordar
+65 a 69,Mujer,725,Recordar
+70 a 79,Mujer,1297,Recordar
+80 y más,Mujer,1416,Recordar
+60 a 64,Hombre,154,Bañarse
+65 a 69,Hombre,140,Bañarse
+70 a 79,Hombre,318,Bañarse
+80 y más,Hombre,451,Bañarse
+60 a 64,Mujer,186,Bañarse
+65 a 69,Mujer,211,Bañarse
+70 a 79,Mujer,537,Bañarse
+80 y más,Mujer,1095,Bañarse
+60 a 64,Hombre,97,Comunicación
+65 a 69,Hombre,107,Comunicación
+70 a 79,Hombre,210,Comunicación
+80 y más,Hombre,228,Comunicación
+60 a 64,Mujer,79,Comunicación
+65 a 69,Mujer,85,Comunicación
+70 a 79,Mujer,202,Comunicación
+80 y más,Mujer,456,Comunicación
+60 a 64,Hombre,46,Problema o condición mental
+65 a 69,Hombre,39,Problema o condición mental
+70 a 79,Hombre,60,Problema o condición mental
+80 y más,Hombre,65,Problema o condición mental
+60 a 64,Mujer,60,Problema o condición mental
+65 a 69,Mujer,46,Problema o condición mental
+70 a 79,Mujer,90,Problema o condición mental
+80 y más,Mujer,146,Problema o condición mental

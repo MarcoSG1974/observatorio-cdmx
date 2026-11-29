@@ -1,18 +1,22 @@
-# NO subir datos raw (confidencialidad INEGI)
-data/raw/*.csv
-data/raw/*.xlsx
+# .gitignore actualizado
 
-# Archivos de sistema
+# Permitir archivos raw de ENUT/ENASIC (microdatos públicos INEGI)
+# !data/raw/*.csv   ← Descomentar si decides subirlos
+
+# Excluir solo archivos temporales y de sistema
 .DS_Store
 Thumbs.db
 *.pyc
 __pycache__/
+.ipynb_checkpoints/
+*.tmp
+*.log
 
-# Archivos de entorno
+# Excluir entornos virtuales
 .env
 venv/
 .venv/
 
-# Archivos temporales
-*.tmp
-*.log
+# Excluir archivos de datos MUY grandes (>100MB) si los hubiera
+# data/raw/*.dta
+# data/raw/*.sav

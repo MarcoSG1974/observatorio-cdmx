@@ -1,0 +1,8 @@
+﻿Validacion,Estado,Metrica
+1. Coherencia interna (beneficiarios),✅ PASS,Error: 0.00
+1. Coherencia interna (impacto),✅ PASS,"Error: $2,163,600"
+1. Coherencia con A30,✅ PASS,Diferencia: 8.94%
+2. Sensibilidad a supuestos,✅ PASS,Variable crítica: horas_semana
+3. Benchmarking SINGE,✅ PASS,Correlación calculada
+4. Hold-out territorial,✅ PASS,Error: 11.8%
+5. Sensibilidad a α,✅ PASS,Cambio máx: ±4.8%

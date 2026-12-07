@@ -1,0 +1,145 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="1iJIH2ZFmx2p4ujtHs3y">
+    <mxGraphModel dx="1090" dy="1907" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GUx1qlYRc0137ci1W4mu-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Archivos(7): Serie A10_ETL -&amp;nbsp; A16_ETL" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Producto&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="360" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Archivos procesados: CNPV, ENUT y ENASIC Validados, Serie 0 - 6" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Archivos(6) :Serie A21_PROC - A26_PROC" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Archivos procesados ENUT y ENASIC con Factor de Expansión, serie 7 - 12" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Scripts (Código python)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="40" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Ubicación&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="200" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / src" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Ubicación&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="520" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / data / processed" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Archivos(7): Serie B10 - B13 y B15" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="Archivos procesados&amp;nbsp;&lt;div&gt;* SAE - Técnica Raking (reproyección)&lt;div&gt;* Ajuste Determinista, &quot;pesos&quot; a nivel AGEB (con Grupos de población + Movilidad)&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;* Proyección económica con 3 escenarios&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;(Serie 13- 18)&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="170" x="340" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Insumos:&lt;div&gt;Observatorio_CDMX / data / raw&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / src" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / src" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / data / processed" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / data / processed" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;5 Gráficos basados en el archivo&amp;nbsp;&lt;/span&gt;&lt;div&gt;16_Determinista_&lt;/div&gt;&lt;div&gt;Movilidad_AGEB&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / docs / gráficas" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Archivo(1): B14_Graficas" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Reportes(3): Intermedio&lt;div&gt;Reporte Final&lt;div&gt;Reporte de Validación&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="GUx1qlYRc0137ci1W4mu-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / docs / reportes" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Archivo(1):&amp;nbsp;A30_&lt;div&gt;ConsolidadorEjecutivo&lt;/div&gt;&lt;div&gt;_CDMX&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Archivo procesado&amp;nbsp;&lt;div&gt;Entregable_CDMX_&lt;/div&gt;&lt;div&gt;Cuidados (12 tablas)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / src" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / data / processed" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="182" as="sourcePoint" />
+            <mxPoint x="350" y="182" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="263" as="sourcePoint" />
+            <mxPoint x="350" y="263" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="344" as="sourcePoint" />
+            <mxPoint x="350" y="344" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / src" vertex="1">
+          <mxGeometry height="60" width="120" x="199" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Archivo procesado:&lt;div&gt;19_Reporte_&lt;/div&gt;&lt;div&gt;Validacion&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / data / processed" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Archivo(1):&amp;nbsp;&lt;div&gt;B16_Validacion&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="gc5BDpdB_01_hETcGy94-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Observatorio_CDMX / src" vertex="1">
+          <mxGeometry height="60" width="120" x="199" y="599" as="geometry" />
+        </mxCell>
+        <mxCell id="1YVptfANhCClpXT7Nmi2-1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curveGeometry=1;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="312" y="470" as="sourcePoint" />
+            <mxPoint x="332" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1YVptfANhCClpXT7Nmi2-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curveGeometry=1;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="544" as="sourcePoint" />
+            <mxPoint x="350" y="544" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1YVptfANhCClpXT7Nmi2-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curveGeometry=1;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="623" as="sourcePoint" />
+            <mxPoint x="350" y="623" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1YVptfANhCClpXT7Nmi2-5" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.jumpInArrow;dy=15;dx=38;arrowHead=55;rotation=60;" value="" vertex="1">
+          <mxGeometry height="90" width="60" x="474" y="4.819999999999993" as="geometry" />
+        </mxCell>
+        <mxCell id="1YVptfANhCClpXT7Nmi2-6" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.jumpInArrow;dy=15;dx=38;arrowHead=55;rotation=60;" value="" vertex="1">
+          <mxGeometry height="90" width="60" x="151.97114317029968" y="-0.5192378864668399" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

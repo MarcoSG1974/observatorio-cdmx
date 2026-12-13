@@ -15,7 +15,7 @@ print("🔄 B15: Impacto SEBIEN + ROI Social (3 escenarios)...")
 # BLOQUE 1: CARGAR B13 v2
 # ==========================================
 print("\n📂 BLOQUE 1: Cargando B13 v2...")
-b13 = pd.read_csv(DIR_PROCESSED / '16_Determinista_Movilidad_v2_AGEb.csv', low_memory=False)
+b13 = pd.read_csv(DIR_PROCESSED / '16_Determinista_Movilidad_AGEB.csv', low_memory=False)
 print(f"   ✅ AGEBs cargadas: {len(b13):,}")
 
 # ==========================================
